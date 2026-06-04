@@ -20,7 +20,7 @@ const codingProfiles = [
     problems: 880,
     rank: 30605,
     color: "accent",
-    link: "https://www.skillrack.com/faces/candidate/trackshome.xhtml",
+    link: "https://skillrack.com/faces/candidate/trackshome.xhtml",
     description: "Consistent practice in competitive programming challenges"
   }
 ]
